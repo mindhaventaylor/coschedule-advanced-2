@@ -1,0 +1,273 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+      "plan": "pro",
+      "credits": 150,
+      "totalCreditsUsed": 428,
+      "joinedAt": "2025-01-15T10:00:00Z",
+      "lastLoginAt": "2025-11-05T08:30:00Z",
+      "preferences": {
+        "theme": "dark",
+        "emailNotifications": true,
+        "weeklyReports": true,
+        "marketingEmails": false,
+        "language": "en-US"
+      },
+      "integrations": {
+        "wordpress": { "connected": true, "connectedAt": "2025-02-01" },
+        "linkedin": { "connected": true, "connectedAt": "2025-01-20" },
+        "facebook": { "connected": true, "connectedAt": "2025-03-15" },
+        "medium": { "connected": false },
+        "twitter": { "connected": false },
+        "mailchimp": { "connected": false }
+      }
+    },
+    {
+      "id": "user_002",
+      "name": "Jane Smith",
+      "email": "jane.smith@marketing.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jane",
+      "plan": "business",
+      "credits": 500,
+      "totalCreditsUsed": 1250,
+      "joinedAt": "2024-11-10T14:30:00Z",
+      "lastLoginAt": "2025-11-05T09:15:00Z"
+    }
+  ],
+  "headlines": [
+    {
+      "id": "hl_001",
+      "userId": "user_001",
+      "text": "10 Proven Strategies to Boost Your Email Open Rates in 2025",
+      "platform": "email",
+      "scores": {
+        "overall": 87,
+        "seo": 85,
+        "clarity": 92,
+        "skimmability": 88,
+        "wordBalance": 80,
+        "sentiment": 85
+      },
+      "createdAt": "2025-11-03T14:20:00Z",
+      "performance": {
+        "clicks": 1234,
+        "impressions": 5678,
+        "ctr": 21.7,
+        "engagement": 8.5
+      }
+    },
+    {
+      "id": "hl_002",
+      "userId": "user_001",
+      "text": "How AI is Transforming Content Marketing: A Complete Guide",
+      "platform": "blog",
+      "scores": {
+        "overall": 92,
+        "seo": 90,
+        "clarity": 95,
+        "skimmability": 90,
+        "wordBalance": 88,
+        "sentiment": 87
+      },
+      "createdAt": "2025-10-31T10:15:00Z",
+      "performance": {
+        "clicks": 2345,
+        "impressions": 8901,
+        "ctr": 26.3,
+        "engagement": 12.3
+      }
+    },
+    {
+      "id": "hl_003",
+      "userId": "user_001",
+      "text": "Why Your Social Media Strategy is Failing (And How to Fix It)",
+      "platform": "linkedin",
+      "scores": {
+        "overall": 85,
+        "seo": 82,
+        "clarity": 88,
+        "skimmability": 85,
+        "wordBalance": 83,
+        "sentiment": 80
+      },
+      "createdAt": "2025-10-29T16:45:00Z",
+      "performance": {
+        "clicks": 987,
+        "impressions": 4321,
+        "ctr": 22.8,
+        "engagement": 9.2
+      }
+    }
+  ],
+  "analytics": {
+    "user_001": {
+      "totalHeadlines": 247,
+      "averageScore": 86,
+      "creditsRemaining": 150,
+      "topPlatform": "blog",
+      "weeklyProgress": [
+        { "date": "2025-10-29", "count": 5, "avgScore": 82 },
+        { "date": "2025-10-30", "count": 8, "avgScore": 85 },
+        { "date": "2025-10-31", "count": 6, "avgScore": 88 },
+        { "date": "2025-11-01", "count": 9, "avgScore": 87 },
+        { "date": "2025-11-02", "count": 7, "avgScore": 84 },
+        { "date": "2025-11-03", "count": 10, "avgScore": 89 },
+        { "date": "2025-11-04", "count": 12, "avgScore": 91 }
+      ],
+      "platformDistribution": {
+        "blog": 45,
+        "email": 38,
+        "social": 32,
+        "youtube": 28,
+        "linkedin": 25,
+        "twitter": 18,
+        "facebook": 22,
+        "instagram": 15
+      },
+      "scoreDistribution": {
+        "0-50": 8,
+        "51-70": 42,
+        "71-85": 97,
+        "86-100": 100
+      }
+    }
+  },
+  "transactions": [
+    {
+      "id": "txn_001",
+      "userId": "user_001",
+      "type": "credit_purchase",
+      "amount": 19.99,
+      "credits": 250,
+      "bonusCredits": 25,
+      "status": "completed",
+      "paymentMethod": "visa_4242",
+      "createdAt": "2025-10-15T12:30:00Z"
+    },
+    {
+      "id": "txn_002",
+      "userId": "user_001",
+      "type": "subscription",
+      "amount": 29.00,
+      "plan": "pro",
+      "billingCycle": "monthly",
+      "status": "active",
+      "paymentMethod": "visa_4242",
+      "createdAt": "2025-01-15T10:00:00Z",
+      "nextBillingDate": "2025-12-15T10:00:00Z"
+    }
+  ],
+  "aiGenerations": [
+    {
+      "id": "gen_001",
+      "userId": "user_001",
+      "originalPrompt": "Email marketing tips",
+      "platform": "email",
+      "variations": [
+        {
+          "headline": "10 Email Marketing Tips That Actually Work in 2025",
+          "score": 89
+        },
+        {
+          "headline": "How to Master Email Marketing: 7 Essential Tips",
+          "score": 87
+        },
+        {
+          "headline": "The Ultimate Email Marketing Tips for Beginners",
+          "score": 85
+        },
+        {
+          "headline": "Email Marketing Tips: A Complete Guide for 2025",
+          "score": 88
+        },
+        {
+          "headline": "Proven Email Marketing Tips to Boost Your ROI",
+          "score": 90
+        }
+      ],
+      "creditsUsed": 1,
+      "createdAt": "2025-11-04T15:20:00Z"
+    }
+  ],
+  "creditPackages": [
+    {
+      "id": "pkg_100",
+      "credits": 100,
+      "price": 9.99,
+      "bonus": 0,
+      "popular": false
+    },
+    {
+      "id": "pkg_250",
+      "credits": 250,
+      "price": 19.99,
+      "bonus": 25,
+      "popular": true
+    },
+    {
+      "id": "pkg_500",
+      "credits": 500,
+      "price": 34.99,
+      "bonus": 75,
+      "popular": false
+    },
+    {
+      "id": "pkg_1000",
+      "credits": 1000,
+      "price": 59.99,
+      "bonus": 200,
+      "popular": false
+    }
+  ],
+  "plans": {
+    "free": {
+      "name": "Free",
+      "price": 0,
+      "billingCycle": "forever",
+      "credits": 10,
+      "features": {
+        "headlineAnalysis": "unlimited",
+        "aiGenerations": 10,
+        "platforms": "all",
+        "analytics": "basic",
+        "support": "community"
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "price": 29,
+      "billingCycle": "monthly",
+      "credits": 100,
+      "features": {
+        "headlineAnalysis": "unlimited",
+        "aiGenerations": 100,
+        "platforms": "all",
+        "analytics": "advanced",
+        "support": "email",
+        "browserExtension": true,
+        "teamMembers": 1
+      }
+    },
+    "business": {
+      "name": "Business",
+      "price": 79,
+      "billingCycle": "monthly",
+      "credits": 500,
+      "features": {
+        "headlineAnalysis": "unlimited",
+        "aiGenerations": 500,
+        "platforms": "all",
+        "analytics": "premium",
+        "support": "priority",
+        "browserExtension": true,
+        "teamMembers": 10,
+        "apiAccess": true,
+        "customIntegrations": true
+      }
+    }
+  }
+}
